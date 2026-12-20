@@ -135,8 +135,11 @@ published anywhere.
   decompress with `gzip -d`, format per line: canonical encoding,
   then gamma_Zg gamma_g gamma_tg gamma gamma_t)
 - `code/`: both C++ implementations, G1/G2 Python checks,
-  `reproduce.sh`
-- `docs/`: frozen protocol, result reports including n=19,
+  `reproduce.sh`, plus the n=19 shard sources
+  `zdom1-shard.cpp` / `zdom2-shard.cpp` and their resumable runner
+  `n19-shard-run.sh` (build as `zdom{1,2}-n19-shard` with
+  `g++ -O3 -fopenmp`; see `docs/n19-shard-dokumentation.md`)
+- `docs/ (incl. G1 n=19 sample `docs/g1-n19-stichprobe.md`, shard/merge documentation `docs/n19-shard-dokumentation.md`, and the run/G2 logs `docs/n19-lauf.log` and `docs/g2-n19.log`)`: frozen protocol, result reports including n=19,
   validation gates report, OEIS draft (German working documents)
 - `.github/workflows/reproduce.yml`: manually dispatched or
   path-triggered reproduction workflow; included in

@@ -17,6 +17,11 @@
 - Licence decision 2026-12-20: the single Zenodo/Citation
   software-record licence field is MIT for the code; data and
   documentation remain separately CC BY 4.0. Author: Dieter.
+- G1 reference sample at n=19 (240/240 exact) and shard/merge
+  documentation integrated (Lumen delta gates), together with the
+  shard sources `code/zdom{1,2}-shard.cpp`, the runner
+  `code/n19-shard-run.sh` and the logs `docs/n19-lauf.log` and
+  `docs/g2-n19.log` named in that documentation.
 - No GitHub push, Zenodo connection, OEIS submission or publication
   has been made from this staging.
 
