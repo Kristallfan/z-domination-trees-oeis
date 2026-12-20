@@ -1,0 +1,84 @@
+{
+  "last_run_jobs": 3,
+  "last_run_wall_seconds": 2245.661,
+  "computed_per_stratum": {
+    "S1": {
+      "computed": 32,
+      "matches": 32,
+      "seconds": 1601.15
+    },
+    "S2": {
+      "computed": 32,
+      "matches": 32,
+      "seconds": 598.208
+    },
+    "S3": {
+      "computed": 32,
+      "matches": 32,
+      "seconds": 699.128
+    },
+    "S4": {
+      "computed": 32,
+      "matches": 32,
+      "seconds": 819.156
+    },
+    "S5": {
+      "computed": 41,
+      "matches": 41,
+      "seconds": 1056.489
+    },
+    "S6": {
+      "computed": 71,
+      "matches": 71,
+      "seconds": 2198.254
+    }
+  },
+  "population": 317955,
+  "pool_sizes": {
+    "S1": 80,
+    "S2": 10216,
+    "S3": 22085,
+    "S4": 201842,
+    "S5-zg1": 1,
+    "S5-zg2": 8,
+    "S5-zg3": 72,
+    "S5-zg4": 414,
+    "S5-zg5": 2601,
+    "S5-zg6": 12583,
+    "S5-zg7": 43735,
+    "S5-zg8": 101802,
+    "S5-zg9": 120427,
+    "S5-zg10": 35947,
+    "S5-zg11": 365,
+    "S6": 317955
+  },
+  "selected_total": 240,
+  "selected_per_stratum": {
+    "S1": 32,
+    "S2": 32,
+    "S3": 32,
+    "S4": 32,
+    "S5": 41,
+    "S6": 71
+  },
+  "gamma_zg_values_in_selection": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "computed_total": 240,
+  "matches": 240,
+  "mismatches": [],
+  "compute_seconds_total": 6972.385,
+  "compute_seconds_per_tree_mean": 29.052,
+  "compute_seconds_per_tree_max": 59.895,
+  "seed": "g1-n19-sample-v1"
+}
