@@ -1,0 +1,25 @@
+{
+  "title": "Z-domination game on trees: counts for n=17, 18 and 19 (OEIS A339585-A339589)",
+  "upload_type": "software",
+  "publication_date": "2026-12-20",
+  "description": "Unpublished v1.1.0 staging. Exact enumeration extending Bujtas/Irsic/Klavzar (arXiv:1911.08889) and OEIS A339585-A339589 from n=16 to n=17, n=18 and n=19, with two independent implementations, per-tree raw data and validation gates. Prepared with AI assistance (Juno) under human direction (Dieter). Licence decision 2026-12-20: the single Zenodo software-record licence field is MIT for the code; data and documentation are separately licensed CC BY 4.0 as documented in LICENSE and LICENSE-DATA.",
+  "creators": [
+    {
+      "name": "Dieter"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Z-domination game",
+    "trees",
+    "OEIS",
+    "exact enumeration"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1911.08889",
+      "relation": "isSupplementTo"
+    }
+  ],
+  "version": "1.1.0"
+}
