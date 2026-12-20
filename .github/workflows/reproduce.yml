@@ -1,5 +1,6 @@
 # v1.1.0 staging workflow. Manual dispatch can select n=13, 17, 18 or 19;
-# push/pull-request runs use the quick n=13 check. No run has been made from staging yet.
+# push/pull-request runs use the quick n=13 check. Scripts are invoked via
+# bash so the workflow also works when executable bits were not preserved.
 name: Reproduce Z-domination counts (v1.1.0 staging)
 
 on:
@@ -58,14 +59,14 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Verify release manifest
-        run: ./verify_manifest.sh
+        run: bash ./verify_manifest.sh
 
       - name: Recompute and compare both implementations
         shell: bash
         run: |
           set -euo pipefail
           cd code
-          ./reproduce.sh "$N" 2>&1 | tee "reproduce-n${N}.log"
+          bash ./reproduce.sh "$N" 2>&1 | tee "reproduce-n${N}.log"
           sha256sum "repro1-n${N}.txt" "repro2-n${N}.txt" | tee "reproduce-n${N}.sha256"
 
       - name: Upload reproduction log and hashes
