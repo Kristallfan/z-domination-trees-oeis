@@ -1,0 +1,121 @@
+[2026-12-20T17:10:48+0100] n=19 Gesamtlauf gestartet (sequenziell, Impl 1 dann Impl 2). Sanity n=13 vorher: beide byte-identisch zu results1-n13.txt.
+[2026-12-20T17:10:48+0100] Impl 1: Start ./zdom1-n19 19 results1-n19.txt.tmp
+[2026-12-20T18:00:57+0100] UNTERBRECHUNG: Erster Impl-1-Lauf nach ca. 49,6 min durch SIGTERM beendet (VM-Neustart, uptime danach 1 min), keine Ergebnisdatei. Neustart des Laufs von vorn.
+[2026-12-20T18:01:02+0100] n=19 Gesamtlauf (Wiederaufnahme) gestartet, sequenziell Impl 1 dann Impl 2. Sanity n=13 nach Neustart: beide byte-identisch zu results1-n13.txt.
+[2026-12-20T18:01:02+0100] Impl 1: Start ./zdom1-n19 19 results1-n19.txt.tmp
+[2026-12-20T19:39:43+0100] UNTERBRECHUNG 2: Impl-1-Lauf nach ca. 98,1 min erneut durch SIGTERM beendet (VM-Neustart, uptime danach 0 min), keine Ergebnisdatei. Verfahren angepasst: Shard-Laeufe mit persistierten Teilergebnissen, Solver/Generator unveraendert, nur Partitionierung der Baumliste (siehe n19-ergebnis.md spaeter).
+[2026-12-20T19:41:49+0100] Shard-Verfahren verifiziert: zdom{1,2}-shard.cpp Diff zu Originalen nur in main (Partitionierung); n=13 beide byte-identisch zu results1-n13.txt; n=16 in 8 Shards je Impl., Merge byte-identisch zu results1-n16.txt bzw. results2-n16.txt. n=19 jetzt 12 Shards/Impl. via n19-shard-run.sh, Teilergebnisse in n19-shards/.
+[2026-12-20T19:41:50+0100] n=19 Shard-Gesamtlauf gestartet/wiederaufgenommen (12 Shards, sequenziell Impl 1 dann Impl 2).
+[2026-12-20T19:41:50+0100] Impl 1 Shard 0/12: Start ./zdom1-n19-shard 19 n19-shards/impl1-shard00-of-12.txt.tmp 0 12 (erwartet 26497 Zeilen)
+n=19 shard=0/12 trees=26497 total_trees=317955 A339585=16615 A339586=325 A339587=241 A339588=8229 A339589=4130 gen_s=0.669 solve_s=292.885
+[2026-12-20T19:46:44+0100] Impl 1 Shard 0/12: Exit-Code 0, Wandzeit 294 s
+[2026-12-20T19:46:44+0100] Impl 1 Shard 0/12: fertig, n19-shards/impl1-shard00-of-12.txt (26497 Zeilen).
+[2026-12-20T19:46:44+0100] Impl 1 Shard 1/12: Start ./zdom1-n19-shard 19 n19-shards/impl1-shard01-of-12.txt.tmp 1 12 (erwartet 26497 Zeilen)
+n=19 shard=1/12 trees=26497 total_trees=317955 A339585=16572 A339586=318 A339587=209 A339588=8309 A339589=4200 gen_s=0.610 solve_s=293.574
+[2026-12-20T19:51:38+0100] Impl 1 Shard 1/12: Exit-Code 0, Wandzeit 294 s
+[2026-12-20T19:51:38+0100] Impl 1 Shard 1/12: fertig, n19-shards/impl1-shard01-of-12.txt (26497 Zeilen).
+[2026-12-20T19:51:38+0100] Impl 1 Shard 2/12: Start ./zdom1-n19-shard 19 n19-shards/impl1-shard02-of-12.txt.tmp 2 12 (erwartet 26497 Zeilen)
+n=19 shard=2/12 trees=26497 total_trees=317955 A339585=16330 A339586=294 A339587=224 A339588=8231 A339589=4258 gen_s=0.481 solve_s=295.926
+[2026-12-20T19:56:35+0100] Impl 1 Shard 2/12: Exit-Code 0, Wandzeit 297 s
+[2026-12-20T19:56:35+0100] Impl 1 Shard 2/12: fertig, n19-shards/impl1-shard02-of-12.txt (26497 Zeilen).
+[2026-12-20T19:56:35+0100] Impl 1 Shard 3/12: Start ./zdom1-n19-shard 19 n19-shards/impl1-shard03-of-12.txt.tmp 3 12 (erwartet 26496 Zeilen)
+n=19 shard=3/12 trees=26496 total_trees=317955 A339585=16485 A339586=319 A339587=236 A339588=8206 A339589=4231 gen_s=0.468 solve_s=291.506
+[2026-12-20T20:01:27+0100] Impl 1 Shard 3/12: Exit-Code 0, Wandzeit 292 s
+[2026-12-20T20:01:27+0100] Impl 1 Shard 3/12: fertig, n19-shards/impl1-shard03-of-12.txt (26496 Zeilen).
+[2026-12-20T20:01:27+0100] Impl 1 Shard 4/12: Start ./zdom1-n19-shard 19 n19-shards/impl1-shard04-of-12.txt.tmp 4 12 (erwartet 26496 Zeilen)
+n=19 shard=4/12 trees=26496 total_trees=317955 A339585=16521 A339586=294 A339587=229 A339588=8299 A339589=4221 gen_s=0.491 solve_s=294.998
+[2026-12-20T20:06:22+0100] Impl 1 Shard 4/12: Exit-Code 0, Wandzeit 295 s
+[2026-12-20T20:06:22+0100] Impl 1 Shard 4/12: fertig, n19-shards/impl1-shard04-of-12.txt (26496 Zeilen).
+[2026-12-20T20:06:22+0100] Impl 1 Shard 5/12: Start ./zdom1-n19-shard 19 n19-shards/impl1-shard05-of-12.txt.tmp 5 12 (erwartet 26496 Zeilen)
+n=19 shard=5/12 trees=26496 total_trees=317955 A339585=16447 A339586=331 A339587=213 A339588=8261 A339589=4257 gen_s=0.486 solve_s=298.982
+[2026-12-20T20:11:22+0100] Impl 1 Shard 5/12: Exit-Code 0, Wandzeit 300 s
+[2026-12-20T20:11:22+0100] Impl 1 Shard 5/12: fertig, n19-shards/impl1-shard05-of-12.txt (26496 Zeilen).
+[2026-12-20T20:11:22+0100] Impl 1 Shard 6/12: Start ./zdom1-n19-shard 19 n19-shards/impl1-shard06-of-12.txt.tmp 6 12 (erwartet 26496 Zeilen)
+n=19 shard=6/12 trees=26496 total_trees=317955 A339585=16496 A339586=305 A339587=226 A339588=8335 A339589=4269 gen_s=0.482 solve_s=300.908
+[2026-12-20T20:16:23+0100] Impl 1 Shard 6/12: Exit-Code 0, Wandzeit 301 s
+[2026-12-20T20:16:23+0100] Impl 1 Shard 6/12: fertig, n19-shards/impl1-shard06-of-12.txt (26496 Zeilen).
+[2026-12-20T20:16:23+0100] Impl 1 Shard 7/12: Start ./zdom1-n19-shard 19 n19-shards/impl1-shard07-of-12.txt.tmp 7 12 (erwartet 26496 Zeilen)
+n=19 shard=7/12 trees=26496 total_trees=317955 A339585=16462 A339586=318 A339587=234 A339588=8276 A339589=4262 gen_s=0.487 solve_s=296.332
+[2026-12-20T20:21:20+0100] Impl 1 Shard 7/12: Exit-Code 0, Wandzeit 297 s
+[2026-12-20T20:21:20+0100] Impl 1 Shard 7/12: fertig, n19-shards/impl1-shard07-of-12.txt (26496 Zeilen).
+[2026-12-20T20:21:20+0100] Impl 1 Shard 8/12: Start ./zdom1-n19-shard 19 n19-shards/impl1-shard08-of-12.txt.tmp 8 12 (erwartet 26496 Zeilen)
+n=19 shard=8/12 trees=26496 total_trees=317955 A339585=16513 A339586=342 A339587=227 A339588=8208 A339589=4176 gen_s=0.491 solve_s=294.278
+[2026-12-20T20:26:15+0100] Impl 1 Shard 8/12: Exit-Code 0, Wandzeit 295 s
+[2026-12-20T20:26:15+0100] Impl 1 Shard 8/12: fertig, n19-shards/impl1-shard08-of-12.txt (26496 Zeilen).
+[2026-12-20T20:26:15+0100] Impl 1 Shard 9/12: Start ./zdom1-n19-shard 19 n19-shards/impl1-shard09-of-12.txt.tmp 9 12 (erwartet 26496 Zeilen)
+n=19 shard=9/12 trees=26496 total_trees=317955 A339585=16453 A339586=316 A339587=216 A339588=8314 A339589=4168 gen_s=0.480 solve_s=297.008
+[2026-12-20T20:31:13+0100] Impl 1 Shard 9/12: Exit-Code 0, Wandzeit 298 s
+[2026-12-20T20:31:13+0100] Impl 1 Shard 9/12: fertig, n19-shards/impl1-shard09-of-12.txt (26496 Zeilen).
+[2026-12-20T20:31:13+0100] Impl 1 Shard 10/12: Start ./zdom1-n19-shard 19 n19-shards/impl1-shard10-of-12.txt.tmp 10 12 (erwartet 26496 Zeilen)
+n=19 shard=10/12 trees=26496 total_trees=317955 A339585=16441 A339586=332 A339587=235 A339588=8266 A339589=4252 gen_s=0.491 solve_s=298.096
+[2026-12-20T20:36:11+0100] Impl 1 Shard 10/12: Exit-Code 0, Wandzeit 298 s
+[2026-12-20T20:36:11+0100] Impl 1 Shard 10/12: fertig, n19-shards/impl1-shard10-of-12.txt (26496 Zeilen).
+[2026-12-20T20:36:11+0100] Impl 1 Shard 11/12: Start ./zdom1-n19-shard 19 n19-shards/impl1-shard11-of-12.txt.tmp 11 12 (erwartet 26496 Zeilen)
+n=19 shard=11/12 trees=26496 total_trees=317955 A339585=16577 A339586=311 A339587=209 A339588=8371 A339589=4176 gen_s=0.492 solve_s=297.447
+[2026-12-20T20:41:09+0100] Impl 1 Shard 11/12: Exit-Code 0, Wandzeit 298 s
+[2026-12-20T20:41:09+0100] Impl 1 Shard 11/12: fertig, n19-shards/impl1-shard11-of-12.txt (26496 Zeilen).
+[2026-12-20T20:41:10+0100] Impl 1: Merge-Zeilenzahl 317955 (erwartet 317955)
+[2026-12-20T20:41:10+0100] Impl 1: results1-n19.txt fertig.
+[2026-12-20T20:41:10+0100] Impl 2 Shard 0/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard00-of-12.txt.tmp 0 12 (erwartet 26497 Zeilen)
+n=19 shard=0/12 trees=26497 total_trees=317955 A339585=16615 A339586=325 A339587=241 A339588=8229 A339589=4130 gen_s=11.321 solve_s=327.467
+[2026-12-20T20:46:48+0100] Impl 2 Shard 0/12: Exit-Code 0, Wandzeit 338 s
+[2026-12-20T20:46:49+0100] Impl 2 Shard 0/12: fertig, n19-shards/impl2-shard00-of-12.txt (26497 Zeilen).
+[2026-12-20T20:46:49+0100] Impl 2 Shard 1/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard01-of-12.txt.tmp 1 12 (erwartet 26497 Zeilen)
+n=19 shard=1/12 trees=26497 total_trees=317955 A339585=16572 A339586=318 A339587=209 A339588=8309 A339589=4200 gen_s=10.882 solve_s=329.555
+[2026-12-20T20:52:29+0100] Impl 2 Shard 1/12: Exit-Code 0, Wandzeit 340 s
+[2026-12-20T20:52:29+0100] Impl 2 Shard 1/12: fertig, n19-shards/impl2-shard01-of-12.txt (26497 Zeilen).
+[2026-12-20T20:52:29+0100] Impl 2 Shard 2/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard02-of-12.txt.tmp 2 12 (erwartet 26497 Zeilen)
+n=19 shard=2/12 trees=26497 total_trees=317955 A339585=16330 A339586=294 A339587=224 A339588=8231 A339589=4258 gen_s=10.978 solve_s=331.584
+[2026-12-20T20:58:12+0100] Impl 2 Shard 2/12: Exit-Code 0, Wandzeit 343 s
+[2026-12-20T20:58:12+0100] Impl 2 Shard 2/12: fertig, n19-shards/impl2-shard02-of-12.txt (26497 Zeilen).
+[2026-12-20T20:58:12+0100] Impl 2 Shard 3/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard03-of-12.txt.tmp 3 12 (erwartet 26496 Zeilen)
+n=19 shard=3/12 trees=26496 total_trees=317955 A339585=16485 A339586=319 A339587=236 A339588=8206 A339589=4231 gen_s=10.991 solve_s=333.026
+[2026-12-20T21:03:56+0100] Impl 2 Shard 3/12: Exit-Code 0, Wandzeit 344 s
+[2026-12-20T21:03:56+0100] Impl 2 Shard 3/12: fertig, n19-shards/impl2-shard03-of-12.txt (26496 Zeilen).
+[2026-12-20T21:03:56+0100] Impl 2 Shard 4/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard04-of-12.txt.tmp 4 12 (erwartet 26496 Zeilen)
+n=19 shard=4/12 trees=26496 total_trees=317955 A339585=16521 A339586=294 A339587=229 A339588=8299 A339589=4221 gen_s=11.094 solve_s=326.348
+[2026-12-20T21:09:34+0100] Impl 2 Shard 4/12: Exit-Code 0, Wandzeit 338 s
+[2026-12-20T21:09:34+0100] Impl 2 Shard 4/12: fertig, n19-shards/impl2-shard04-of-12.txt (26496 Zeilen).
+[2026-12-20T21:09:34+0100] Impl 2 Shard 5/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard05-of-12.txt.tmp 5 12 (erwartet 26496 Zeilen)
+n=19 shard=5/12 trees=26496 total_trees=317955 A339585=16447 A339586=331 A339587=213 A339588=8261 A339589=4257 gen_s=11.230 solve_s=329.069
+[2026-12-20T21:15:14+0100] Impl 2 Shard 5/12: Exit-Code 0, Wandzeit 340 s
+[2026-12-20T21:15:14+0100] Impl 2 Shard 5/12: fertig, n19-shards/impl2-shard05-of-12.txt (26496 Zeilen).
+[2026-12-20T21:15:14+0100] Impl 2 Shard 6/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard06-of-12.txt.tmp 6 12 (erwartet 26496 Zeilen)
+[2026-12-20T21:20:30+0100] UNTERBRECHUNG 3: VM-Neustart (SIGTERM) waehrend Impl 2 Shard 6/12. Gesichert: Impl 1 komplett (results1-n19.txt), Impl 2 Shards 0-5. Wiederaufnahme via n19-shard-run.sh, fertige Shards werden uebersprungen.
+[2026-12-20T21:20:31+0100] n=19 Shard-Gesamtlauf gestartet/wiederaufgenommen (12 Shards, sequenziell Impl 1 dann Impl 2).
+[2026-12-20T21:20:31+0100] Impl 1: results1-n19.txt existiert vollstaendig, uebersprungen.
+[2026-12-20T21:20:31+0100] Impl 2 Shard 0/12: existiert vollstaendig (26497 Zeilen), uebersprungen.
+[2026-12-20T21:20:31+0100] Impl 2 Shard 1/12: existiert vollstaendig (26497 Zeilen), uebersprungen.
+[2026-12-20T21:20:31+0100] Impl 2 Shard 2/12: existiert vollstaendig (26497 Zeilen), uebersprungen.
+[2026-12-20T21:20:31+0100] Impl 2 Shard 3/12: existiert vollstaendig (26496 Zeilen), uebersprungen.
+[2026-12-20T21:20:31+0100] Impl 2 Shard 4/12: existiert vollstaendig (26496 Zeilen), uebersprungen.
+[2026-12-20T21:20:31+0100] Impl 2 Shard 5/12: existiert vollstaendig (26496 Zeilen), uebersprungen.
+[2026-12-20T21:20:31+0100] Impl 2 Shard 6/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard06-of-12.txt.tmp 6 12 (erwartet 26496 Zeilen)
+n=19 shard=6/12 trees=26496 total_trees=317955 A339585=16496 A339586=305 A339587=226 A339588=8335 A339589=4269 gen_s=11.438 solve_s=329.659
+[2026-12-20T21:26:12+0100] Impl 2 Shard 6/12: Exit-Code 0, Wandzeit 341 s
+[2026-12-20T21:26:12+0100] Impl 2 Shard 6/12: fertig, n19-shards/impl2-shard06-of-12.txt (26496 Zeilen).
+[2026-12-20T21:26:12+0100] Impl 2 Shard 7/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard07-of-12.txt.tmp 7 12 (erwartet 26496 Zeilen)
+n=19 shard=7/12 trees=26496 total_trees=317955 A339585=16462 A339586=318 A339587=234 A339588=8276 A339589=4262 gen_s=11.256 solve_s=329.834
+[2026-12-20T21:31:53+0100] Impl 2 Shard 7/12: Exit-Code 0, Wandzeit 341 s
+[2026-12-20T21:31:53+0100] Impl 2 Shard 7/12: fertig, n19-shards/impl2-shard07-of-12.txt (26496 Zeilen).
+[2026-12-20T21:31:53+0100] Impl 2 Shard 8/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard08-of-12.txt.tmp 8 12 (erwartet 26496 Zeilen)
+n=19 shard=8/12 trees=26496 total_trees=317955 A339585=16513 A339586=342 A339587=227 A339588=8208 A339589=4176 gen_s=11.235 solve_s=324.088
+[2026-12-20T21:37:29+0100] Impl 2 Shard 8/12: Exit-Code 0, Wandzeit 336 s
+[2026-12-20T21:37:29+0100] Impl 2 Shard 8/12: fertig, n19-shards/impl2-shard08-of-12.txt (26496 Zeilen).
+[2026-12-20T21:37:29+0100] Impl 2 Shard 9/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard09-of-12.txt.tmp 9 12 (erwartet 26496 Zeilen)
+n=19 shard=9/12 trees=26496 total_trees=317955 A339585=16453 A339586=316 A339587=216 A339588=8314 A339589=4168 gen_s=11.128 solve_s=330.090
+[2026-12-20T21:43:10+0100] Impl 2 Shard 9/12: Exit-Code 0, Wandzeit 341 s
+[2026-12-20T21:43:10+0100] Impl 2 Shard 9/12: fertig, n19-shards/impl2-shard09-of-12.txt (26496 Zeilen).
+[2026-12-20T21:43:10+0100] Impl 2 Shard 10/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard10-of-12.txt.tmp 10 12 (erwartet 26496 Zeilen)
+n=19 shard=10/12 trees=26496 total_trees=317955 A339585=16441 A339586=332 A339587=235 A339588=8266 A339589=4252 gen_s=11.409 solve_s=328.107
+[2026-12-20T21:48:50+0100] Impl 2 Shard 10/12: Exit-Code 0, Wandzeit 340 s
+[2026-12-20T21:48:50+0100] Impl 2 Shard 10/12: fertig, n19-shards/impl2-shard10-of-12.txt (26496 Zeilen).
+[2026-12-20T21:48:50+0100] Impl 2 Shard 11/12: Start ./zdom2-n19-shard 19 n19-shards/impl2-shard11-of-12.txt.tmp 11 12 (erwartet 26496 Zeilen)
+n=19 shard=11/12 trees=26496 total_trees=317955 A339585=16577 A339586=311 A339587=209 A339588=8371 A339589=4176 gen_s=11.132 solve_s=323.579
+[2026-12-20T21:54:24+0100] Impl 2 Shard 11/12: Exit-Code 0, Wandzeit 334 s
+[2026-12-20T21:54:24+0100] Impl 2 Shard 11/12: fertig, n19-shards/impl2-shard11-of-12.txt (26496 Zeilen).
+[2026-12-20T21:54:25+0100] Impl 2: Merge-Zeilenzahl 317955 (erwartet 317955)
+[2026-12-20T21:54:25+0100] Impl 2: results2-n19.txt fertig.
+[2026-12-20T21:54:25+0100] n=19 Shard-Gesamtlauf DONE: beide Implementierungen fertig.
+[2026-12-20T21:54:42+0100] G2-nauty n=19 gestartet: PYTHONPATH=.pylibs python3 g2_nauty_check.py 19
+[2026-12-20T21:55:44+0100] G2-nauty n=19 BESTANDEN (Impl1/Impl2 je 317955 verschiedene Zertifikate, networkx-Menge identisch, Exit 0). n19-ergebnis.md geschrieben. n=19 NICHT in b-Files/OEIS-Entwurf/ergebnis.md/Release integriert.

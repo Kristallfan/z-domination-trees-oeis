@@ -1,0 +1,4 @@
+n=19 Impl.1: 317955 Baeume, 317955 verschiedene nauty-Zertifikate, A000055=317955 -> OK (15.8s)
+n=19 Impl.2: 317955 Baeume, 317955 verschiedene nauty-Zertifikate, A000055=317955 -> OK (15.7s)
+n=19 networkx: 317955 Baeume, Zertifikatmenge == results1: True -> OK (21.7s)
+G2 GESAMT: BESTANDEN
