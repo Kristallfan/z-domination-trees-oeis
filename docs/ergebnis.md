@@ -234,10 +234,9 @@ und analog `zdom2`.
 
 - OEIS-Einreichung: nicht erfolgt; menschliche Einreichung und
   Verantwortung bleiben Dieters Gate.
-- Zenodo-/Veröffentlichungs-Gate: Das einzelne Lizenzfeld in den
-  Metadaten ist vorläufig und noch nicht endgültig entschieden;
-  dokumentierte Absicht bleibt Code MIT, Daten/Dokumentation
-  CC BY 4.0.
+- Zenodo-/Veröffentlichungs-Gate: Lizenz entschieden (2026-12-20):
+  Software-Record MIT, Daten/Dokumentation separat CC BY 4.0;
+  Mischlizenz im Zenodo-Record vor Deposit zu verifizieren.
 - Die asymptotische Frage der Arbeit (Problem 7.1, Anteil der
   Bäume mit γ_Zg = γ_g) bleibt offen; die neuen Anteile
   (n=16: 13095/19320 ≈ 0,678; n=17: 32112/48629 ≈ 0,660;

@@ -126,6 +126,7 @@ fehlender/doppelter Bäume möglich.
 - `data/counts-n4-n19.csv`, `data/b339585.txt` …
   `data/b339589.txt` — um n=19 ergänzt.
 - `docs/n19-ergebnis.md` — dieser Bericht.
-- Die Shard-Teilergebnisse, Shard-Quellvarianten, Binaries und
-  Laufprotokolle sind Arbeitsartefakte außerhalb dieses Stagings
+- Shard-Quellvarianten und Laufprotokolle sind im Release
+  enthalten (code/*-shard.cpp, docs/*.log); Shard-Teilergebnisse
+  und Binaries bleiben externe Arbeitsartefakte
   und nicht Teil des Release-Inhalts.

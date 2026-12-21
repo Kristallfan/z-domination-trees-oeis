@@ -39,7 +39,9 @@ keine Abweichung.
 
 ## Auswahl (vor der Berechnung festgelegt)
 
-Grundgesamtheit: alle 317.955 Zeilen von `results1-n19.txt`.
+Grundgesamtheit: alle 317.955 Zeilen von `results1-n19.txt`
+(im Repository als `data/results1-n19.txt.gz`; das Skript liest
+sie direkt, ein Entpacken ist nicht nötig).
 Strukturelle Merkmale je Baum aus der Kodierung: Maximalgrad,
 Durchmesser (zwei BFS), Blattzahl. Keine Auswahl nach
 Ergebniswerten, außer dem ausdrücklich dokumentierten Stratum S5

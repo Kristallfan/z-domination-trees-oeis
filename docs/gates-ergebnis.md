@@ -71,12 +71,12 @@ Implementierungen und G1 für kleine n.
 ## Offen (Dieters Gates)
 
 - G3: Code/Ergebnisse reproduzierbar veröffentlichen. Das private
-  Repository existiert, aber dieses Staging wurde nicht gepusht
-  oder öffentlich geschaltet.
+  Repository existiert privat; dieses Staging ist dorthin
+  gepusht, aber nicht öffentlich geschaltet.
 - G4: OEIS-Einreichung durch Dieter als menschlichen Einreicher,
   A339585 zuerst.
-- Zenodo-Lizenzfeld: vorläufig, vor Verbindung/Veröffentlichung
-  endgültig zu entscheiden.
+- Zenodo-Lizenzfeld: entschieden (Software-Record MIT, Daten
+  separat CC BY 4.0); Mischlizenz im Record vor Deposit prüfen.
 
 ## Nacharbeit nach Lumens OEIS-Prüfung (2026-12-20)
 
