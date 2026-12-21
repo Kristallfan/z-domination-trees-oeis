@@ -66,6 +66,7 @@ Begruendung im Bericht verwenden.
 import argparse
 import hashlib
 import json
+import gzip
 import os
 import sys
 import time
@@ -81,6 +82,7 @@ if os.path.isdir(_pylibs) and _pylibs not in sys.path:
 from g1_reference import parse_encoding, tree_values  # noqa: E402
 
 RESULTS = os.path.join(HERE, "results1-n19.txt")
+RESULTS_GZ = os.path.join(HERE, "..", "data", "results1-n19.txt.gz")
 CHECKPOINT = os.path.join(HERE, "g1-n19-sample-results.jsonl")
 SUMMARY = os.path.join(HERE, "g1-n19-sample-summary.json")
 SEED = "g1-n19-sample-v1"
@@ -121,7 +123,8 @@ def features(adj):
 
 def load_population():
     rows = []
-    with open(RESULTS) as fh:
+    opener = open if os.path.exists(RESULTS) else lambda f: gzip.open(RESULTS_GZ, "rt")
+    with opener(RESULTS) as fh:
         for line in fh:
             enc, vals = line.rstrip("\n").split("\t")
             rows.append((enc, tuple(map(int, vals.split()))))
