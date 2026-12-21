@@ -102,7 +102,8 @@ implementation, n=18 about 25 min; the recorded n=19 shard sums were
 about 59 min (implementation 1) and 68 min (implementation 2). The
 default reproduction is therefore a multi-hour sequential run on that
 VM. A GitHub Actions workflow for a single selected n is included at
-`.github/workflows/reproduce.yml`; it has not been run from this
+`.github/workflows/reproduce.yml`; it was run on the private repository (run #6, n=13,
+  successful); not yet run from this
 staging.
 
 Verify this package: `./verify_manifest.sh` in the release root.

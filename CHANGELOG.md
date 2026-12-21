@@ -22,7 +22,8 @@
   shard sources `code/zdom{1,2}-shard.cpp`, the runner
   `code/n19-shard-run.sh` and the logs `docs/n19-lauf.log` and
   `docs/g2-n19.log` named in that documentation.
-- No GitHub push, Zenodo connection, OEIS submission or publication
+- Pushed to the private GitHub repository only; no Zenodo
+  connection, OEIS submission or public publication
   has been made from this staging.
 
 ## v1.0.1 — 2026-12-20 (prepared, not published)

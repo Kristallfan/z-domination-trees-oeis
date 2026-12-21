@@ -14,5 +14,5 @@
   nauty check used networkx 3.7 and pynauty 2.8.8.1 and passed,
   including equality with the networkx certificate set.
 - The included GitHub Actions workflow targets `ubuntu-24.04`; it
-  has not yet been executed from this staging, so no hosted-runner
-  compiler or runtime claim is made here.
+  was executed on the private repository; run #6 (2026-12-20)
+  reproduced n=13 successfully on the hosted runner.
